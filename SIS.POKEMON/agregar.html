@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar Pokémon</title>
+    <link rel="stylesheet" href="style.agregar.css">
+</head>
+<div class="contenedor"> 
+<body>
+    <nav class="navbar">
+     <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Pokemon.html">Ver Pokémon</a></li>
+        <li><a href="agregar.html">Agregar</a></li>
+    </ul>
+    </nav>
+
+    <form>
+        <label for="name">Nombre del Pokémon:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <br>
+        <label for="type">Tipo del Pokémon:</label>
+        <select name="type" id="type" required>
+            <option value="Hielo">Hielo</option>
+            <option value="Planta">Planta</option>
+            <option value="Fuego">Fuego</option>
+            <option value="Agua">Agua</option>
+            <option value="Eléctrico">Eléctrico</option>
+            <option value="Psíquico">Psíquico</option>
+            <option value="Normal">Normal</option>
+            <option value="Dragón">Dragón</option>
+            <option value="Volador">Volador</option>
+            <option value="Veneno">Veneno</option>
+            <option value="Roca">Roca</option>
+            <option value="Tierra">Tierra</option>
+            <option value="Bicho">Bicho</option>
+            <option value="Fantasma">Fantasma</option>
+            <option value="Acero">Acero</option>
+            <option value="Lucha">Lucha</option>
+            <option value="Siniestro">Siniestro</option>
+        </select>
+        <br>
+        <br>
+        <label> URL de la imagen </label>
+        <input type="text">
+        <br>
+        <br>
+        <label for="description">Descripción del Pokémon:</label>
+        <textarea id="description" name="description" required></textarea>
+        <br>
+        <br>
+        <button type="reset">Limpiar</button>
+        <button type="submit">Agregar <a href="Pokemon.html"></a></button>
+
+    </form>
+</body>
+</div>
+
+</html>

@@ -1,0 +1,29 @@
+body {
+    background-color: #9eef93;
+    font-family: Arial, sans-serif;
+    background-image: url('pokedex.jpg'), url(fondo.jpg);
+    background-size: 500px, cover;
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+    background-attachment: fixed, fixed;
+    height: auto, auto;
+    margin: 0%, 0%;
+}
+
+ 
+.conteiner {
+     max-width: 200px;
+     margin-top: 5px;
+     background-color: rgb(125, 236, 166);
+     padding: 15px;
+     border-radius: 10px;
+}
+.contenedor {
+    margin-top: 400px;
+    max-width: 365px;
+    margin: auto;
+    background-color: rgb(142, 249, 151);
+    padding: 20px;
+    border-radius: 0px;
+    box-shadow: 0 0 10px;
+}

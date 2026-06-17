@@ -1,0 +1,23 @@
+body {
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   background-image: url('pokeGIF.gif');
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: auto;
+    margin: 0%;
+}
+.contenedor {
+    max-width: 200px;
+    margin: auto;
+    background-color: rgb(178, 255, 228);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px;
+}
+label {
+    display: flex;
+    margin-top: 10px;
+    font-weight: bold;
+}

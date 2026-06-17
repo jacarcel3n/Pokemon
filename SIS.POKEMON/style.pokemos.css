@@ -1,0 +1,139 @@
+body {
+    background-image: url('fondo.webp');
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+h2 {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #333;
+}
+h4 {
+    font-family: 'times new roman', serif;
+    color: #555;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+div.card {
+    background-color: #d8c7c7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+}
+.agua {
+    background-color: #a0c4ff;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    
+}
+.fuego {
+    background-color: #ff6b6b;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    margin-bottom: 2px;
+}
+.planta {
+    background-color: #51cf66;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    margin-bottom: 2px;
+}
+.hielo {
+    background-color: #48dbfb;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.eléctrico {
+    background-color: #ffd43b;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.psíquico {
+    background-color: #9c88ff;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.veneno {
+    background-color: #5008a1;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    justify-content: center;
+}
+.normal {
+    background-color: #9997976c;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.dragón {
+    background-color: #ff6b6b;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    margin-bottom: 2px;
+}
+.volador {
+    background-color: #74b9ff;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.fantasma {
+    background-color: #636e72;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    margin-bottom: 2px;
+}
+.hada {
+    background-color: #ff9ff3;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.tierra {
+    background-color: #d2b48c;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+    margin-bottom: 2px;
+}
+.siniestro {
+    background-color: #2d3436;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 4px 5px;
+}
+.icn {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
